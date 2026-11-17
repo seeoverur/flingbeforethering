@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://flingbeforethering.com/sitemap.xml
